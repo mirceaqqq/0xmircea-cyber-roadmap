@@ -1,2 +1,4 @@
-# 0xmircea-cyber-roadmap
-Roadmap in Cybersecurity
+# 0xMircea Cyber Roadmap
+
+## Despre
+Acest repo conține planul meu de învățare în cybersecurity, laboratoare, write-up-uri și progres zilnic.
